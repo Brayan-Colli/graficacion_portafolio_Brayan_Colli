@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./styles.css">
+    <title>EVI 3D - Campus Tecnológico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <canvas id="canvass"></canvas>
+
+    <!-- Menú de Navegación Dual -->
+    <div id="ui-container">
+        <button class="btn-nav active" id="btn-free">Modo Libre (WASD + Ratón)</button>
+        <button class="btn-nav" data-station="0">Recorrido: Ficha Técnica</button>
+        <button class="btn-nav" data-station="1">Estación 1: Lab. Software</button>
+        <button class="btn-nav" data-station="2">Estación 2: Taller IoT y Robótica</button>
+        <button class="btn-nav" data-station="3">Estación 3: Centro de Datos</button>
+    </div>
+
+    <div id="controls-hint">
+        <strong>Controles:</strong> Clic izquierdo + arrastrar para mirar | Rueda para zoom | Teclas <b>W, A, S, D</b> para caminar | <b>Clic en objetos brillantes</b> para interactuar.
+    </div>
+
+    <!-- Tarjeta Informativa Interactiva -->
+    <div id="info-card">
+        <h2 id="card-title">Título</h2>
+        <p id="card-desc">Descripción</p>
+        <button id="close-card">Cerrar</button>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
